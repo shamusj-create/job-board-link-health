@@ -6,7 +6,11 @@ A daily inventory check helps a job board editor find stale vacancies before the
 
 ## First check
 
-Open the [three-row sample CSV](sample-review.csv) to inspect the output without an account or a run. You can also choose **Free static example** in Apify. For a live check, select **Check my listings** and paste CSV with the columns listingId and applyUrl. Use direct employer posting links from job-boards.greenhouse.io, boards.greenhouse.io, or jobs.ashbyhq.com. Start with one real posting and set a $0.002 run maximum. The fee is $0.002 for each unique verified open or confirmed closed posting. Unknowns and duplicates have zero result fee. Each batch supports up to 1,000 rows from 50 boards.
+If you edit a jobs newsletter, start with the [newsletter check on Apify](https://apify.com/changeable_peddler/expired-job-apply-link-checker/examples/job-newsletter-expired-link-check). Its default mode returns three sample decisions with zero Actor event fees. You can also inspect the [sample CSV](sample-review.csv) without an account.
+
+To check one of your jobs, copy the example to your account, replace the illustrative CSV row with your own listing ID and posting URL, then choose **Check my listings**. Use a direct link from job-boards.greenhouse.io, boards.greenhouse.io or jobs.ashbyhq.com. Check that **Maximum cost per run** is $0.002 before starting. Keep the same listing ID for the next check.
+
+For larger batches use the CSV columns `listingId` and `applyUrl`. One run supports up to 1,000 rows from 50 boards. Allow $0.002 per unique supported posting in the run maximum. Only a verified open or confirmed closed result incurs that fee. Unknowns and duplicates have zero result fees.
 
 | Result | Next step for the editor |
 | --- | --- |
